@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Зайцев Данил — Java/Kotlin Backend Developer</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm 10mm 13mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Calibri", Arial, sans-serif;
+    font-size: 9.2pt;
+    line-height: 1.28;
+    color: #1c232b;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  .name { font-size: 19pt; font-weight: 700; letter-spacing: .4px; line-height: 1.05; margin: 0; }
+  .role { font-size: 10.4pt; font-weight: 600; color: #0b5aa3; margin: 2px 0 3px; }
+  .contacts { font-size: 8.8pt; color: #3d4a57; }
+  .contacts span.sep { color: #b9c4d0; padding: 0 2px; }
+  .accent { height: 2.2px; background: #0b5aa3; margin: 5px 0 6px; }
+
+  h2 {
+    font-size: 8.8pt; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 1px; color: #0b5aa3;
+    margin: 7px 0 3px; padding-bottom: 2px;
+    border-bottom: 1px solid #d6dee8;
+  }
+  p { margin: 0 0 3px; }
+  .lead { text-align: justify; }
+
+  .stack { margin: 0; }
+  .stack b { color: #101820; }
+  .stack .row { margin-bottom: 1.5px; padding-left: 112px; text-indent: -112px; }
+  .lbl { display: inline-block; min-width: 112px; text-indent: 0; color: #5b6b7b; }
+
+  .job { margin-top: 5px; page-break-inside: avoid; }
+  .job:first-of-type { margin-top: 1px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .job-title { font-size: 10pt; font-weight: 700; }
+  .job-date { font-size: 8.8pt; color: #4a5a6a; white-space: nowrap; }
+  .job-co { font-size: 9pt; color: #33414f; margin: 0 0 1px; }
+  .job-co .dot { color: #b9c4d0; padding: 0 3px; }
+  .project { font-size: 8.9pt; color: #3f4d5b; font-style: italic; margin: 0 0 2px; }
+
+  ul { margin: 0; padding-left: 12px; }
+  li { margin: 0 0 1.8px; }
+  li::marker { color: #0b5aa3; }
+  strong { font-weight: 600; color: #0e1620; }
+
+  .edu .row { display: flex; gap: 7px; margin-bottom: 1.5px; }
+  .edu .yr { min-width: 34px; color: #5b6b7b; }
+  .two { display: flex; gap: 18px; }
+  .two > div { flex: 1; }
+  .small { font-size: 8.9pt; color: #3f4d5b; }
+</style>
+</head>
+<body>
+
+  <div class="name">ЗАЙЦЕВ ДАНИЛ АЛЕКСЕЕВИЧ</div>
+  <div class="role">Java / Kotlin Backend Developer · биллинг, интеграции, высоконагруженные сервисы</div>
+  <div class="contacts">
+    Санкт-Петербург <span class="sep">·</span> удалённо / гибрид (Москва — обсуждается) <span class="sep">·</span> готов к командировкам
+    <br>+7 950 334-56-63 <span class="sep">·</span> giveknotgiveknot@gmail.com <span class="sep">·</span> Telegram: @DanteAlegori
+    <span class="sep">·</span> GitHub: <a href="https://github.com/USERNAME">github.com/USERNAME</a> <span class="sep">·</span> английский — B1
+  </div>
+  <div class="accent"></div>
+
+  <h2>Профиль</h2>
+  <p class="lead">
+    Backend-разработчик на Java и Kotlin, 4 года коммерческой разработки. Отвечаю за расчётный контур: региональный биллинг ЖКХ
+    и интеграционный шлюз с ГИС ЖКХ, WMS с обязательной маркировкой «Честный знак». Строю обработку данных так, чтобы начисления
+    и остатки не терялись и не дублировались: RabbitMQ (батчи до 10 000 записей, manual ACK, DLQ), Circuit Breaker на внешние API,
+    PostgreSQL (индексы, EXPLAIN, устранение N+1). Перевёл критический интеграционный модуль с Groovy на Kotlin + Spring Boot.
+    Работаю с code review, CI/CD и L3-дежурствами; Apache Kafka и Kubernetes — учебные проекты.
+  </p>
+
+  <h2>Ключевые компетенции</h2>
+  <div class="stack">
+    <div class="row"><span class="lbl">Языки</span><b>Java 8 / 11 / 17, Kotlin</b> (Coroutines, DSL), SQL</div>
+    <div class="row"><span class="lbl">Backend</span><b>Spring Boot, Spring Framework, Spring Data JPA, Hibernate</b>, REST API, SOAP / WSDL / XSD, JAXB, JUnit 5, MockK, Maven, Gradle</div>
+    <div class="row"><span class="lbl">Данные и очереди</span><b>PostgreSQL</b> (индексы, EXPLAIN, оконные функции, CTE, дедупликация), <b>RabbitMQ / Spring AMQP</b> (batch, manual ACK, DLQ, retry, идемпотентность), Apache Kafka</div>
+    <div class="row"><span class="lbl">Инфраструктура</span>Docker, Kubernetes (учебный опыт), Git, CI/CD</div>
+    <div class="row"><span class="lbl">Архитектура</span>интеграционные сервисы и микросервисные взаимодействия (REST, очереди), модульный монолит, State Machine, Circuit Breaker, SOLID, паттерны проектирования</div>
+    <div class="row"><span class="lbl">Домены</span>биллинг и начисления ЖКХ, WMS / склад, маркировка, госинтеграции (ГИС ЖКХ), 1С</div>
+  </div>
+
+  <h2>Опыт работы</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <div class="job-title">Java-разработчик</div>
+      <div class="job-date">январь 2025 — настоящее время</div>
+    </div>
+    <div class="job-co">ООО «Краевой вычислительный центр» <span class="dot">·</span> Барнаул, удалённо</div>
+    <div class="project">Высоконагруженный региональный биллинг ЖКХ Алтайского края и отказоустойчивый интеграционный шлюз с ГИС ЖКХ.
+      Команда: 4 backend, 2 QA, 1 DevOps; двухнедельные спринты (Scrum), code review, CI/CD.</div>
+    <ul>
+      <li><strong>Миграция интеграционного модуля:</strong> перевёл шлюз ГИС ЖКХ с Groovy на <strong>Kotlin + Spring Boot</strong> —
+        Coroutines для неблокирующего I/O, Kotlin DSL для декларативных API-контрактов. Типизация на этапе компиляции вместо
+        runtime-ошибок, ускорен вывод новых интеграционных методов.</li>
+      <li><strong>Асинхронные начисления:</strong> спроектировал очередь на Spring AMQP с пакетной выгрузкой
+        до <strong>10 000 записей</strong>, manual ACK и <strong>DLQ</strong> — сбойные сообщения изолированы, повторная обработка без потерь и дублей.</li>
+      <li><strong>Отказоустойчивость:</strong> внедрил <strong>Circuit Breaker</strong> на внешний шлюз — при недоступности
+        контрагента сервис не падает каскадом, приостанавливает вычитку очереди, шлёт алерты и восстанавливается автоматически.</li>
+      <li><strong>SOAP/XML-интеграции:</strong> генерация моделей по WSDL/XSD, кастомный маппинг и валидация через JAXB,
+        проектирование XML-схем ядра биллинга.</li>
+      <li><strong>PostgreSQL и качество данных:</strong> устранил дублирование сущностей при пакетной синхронизации объектов
+        недвижимости, провёл аудит и очистку исторических данных, оптимизировал JPQL/SQL и убрал N+1.</li>
+      <li><strong>L3-поддержка:</strong> расследовал аномалии и расхождения балансов локальной БД и внешнего шлюза,
+        покрывал бизнес-логику тестами (JUnit 5, MockK), проводил code review.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div class="job-title">Java-разработчик</div>
+      <div class="job-date">февраль 2023 — январь 2025</div>
+    </div>
+    <div class="job-co">«Айти Шеф» <span class="dot">·</span> Омск <span class="dot">·</span> разработка ПО для складской логистики</div>
+    <div class="project">Развитие ядра WMS (модульный монолит) и интеграция с национальной системой цифровой маркировки «Честный знак».</div>
+    <ul>
+      <li><strong>Интеграция «Честный знак»:</strong> перевёл ядро WMS на <strong>API v3</strong>, реализовал валидацию,
+        обработку сетевых ошибок и retry-политику повторной отправки пакетов маркировки.</li>
+      <li><strong>Складские процессы:</strong> спроектировал модуль инвентаризации на <strong>State Machine</strong> для терминалов
+        сбора данных (ТСД) — сквозная валидация сканов, сверка остатков с PostgreSQL, автоматическое формирование учётных
+        документов в связке с 1С.</li>
+      <li><strong>Производительность:</strong> оптимизировал SQL для агрегации кодов DataMatrix, внедрил составные индексы —
+        ускорил отклик складских операций в пиковые нагрузки.</li>
+      <li><strong>Мобильный клиент WMS:</strong> по своей инициативе разработал Android-приложение на Kotlin + Jetpack Compose,
+        заменившее устаревший консольный терминал.</li>
+      <li><strong>Надёжность:</strong> переписал модуль аутентификации и работы с токенами внешних сервисов, устранил каскадную
+        мульти-отправку запросов — защита собственного шлюза от перегрузки.</li>
+      <li><strong>Наставничество:</strong> онбординг стажёров, архитектурная документация модулей, выступления с техническими
+        решениями на внутренних ИТ-конференциях.</li>
+    </ul>
+  </div>
+
+  <h2>Образование</h2>
+  <div class="edu">
+    <div class="row"><span class="yr">2025</span><span><strong>Омский ГАУ им. П. А. Столыпина</strong> — Информационные системы и технологии (высшее)</span></div>
+    <div class="row"><span class="yr">2021</span><span><strong>Омская академия экономики и предпринимательства</strong> — Информационные системы и программирование (среднее специальное)</span></div>
+  </div>
+
+</body>
+</html>
