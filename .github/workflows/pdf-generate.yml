@@ -7,6 +7,7 @@ on:
       - 'scripts/generate-pdf.mjs'
       - 'scripts/package.json'
       - 'scripts/package-lock.json'
+      - '.github/workflows/pdf-generate.yml'
 
 permissions:
   contents: write
@@ -33,6 +34,10 @@ jobs:
       - name: Install dependencies
         working-directory: scripts
         run: npm ci
+
+      - name: Install Chromium
+        working-directory: scripts
+        run: npx playwright install --with-deps chromium
 
       - name: Generate
         working-directory: scripts
